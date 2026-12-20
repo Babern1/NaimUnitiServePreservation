@@ -13,7 +13,7 @@ The purpose of this project is to document the original UnitiServe's constructio
 
 ## A small computer inside a hi-fi component
 
-The first recognisable part of the hardware is the motherboard. The inspected UnitiServe contains a **VIA EPIA-EN15000G** Mini-ITX board. This is a small x86 PC motherboard from the era when VIA specialised in compact, relatively low-power systems.
+The first recognisable part of the hardware is the motherboard. The inspected UnitiServe contains a **[VIA EPIA-EN15000G](https://theretroweb.com/motherboards/s/via-epia-en)** Mini-ITX board. This is a small x86 PC motherboard from the era when VIA specialised in compact, relatively low-power systems.
 
 Its processor is a **VIA C7**, rated at a nominal **1.5 GHz** in this motherboard model. The machine also contains DDR2 memory, apparently a **1 GB module**. The exact memory markings will be recorded during further examination.
 
