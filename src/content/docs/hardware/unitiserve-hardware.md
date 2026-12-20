@@ -10,7 +10,7 @@ The initial inspection used **owner-supplied, non-disassembly photographs**, rev
 
 | Component | Identification | Evidence / qualification |
 | --- | --- | --- |
-| Motherboard | VIA EPIA-EN15000G Mini-ITX | Board markings in photographs |
+| Motherboard | [VIA EPIA-EN15000G Mini-ITX](https://theretroweb.com/motherboards/s/via-epia-en) | Board markings in photographs |
 | Processor | VIA C7 at nominal 1.5 GHz | Published motherboard specification |
 | Memory | DDR2 module, approximately 1 GB | Initial photographed configuration |
 | Operating system | Windows XP Embedded | Reported/documented platform; disk not yet inspected |
