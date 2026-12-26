@@ -20,13 +20,13 @@ Following the [20 December initial inspection](/NaimUnitiServePreservation/resea
 - Documented the front panel and both sides of the flat flexible cables, including exposed contact orientation.
 - Removed and photographed both sides of the rear digital output PCB, including its BNC and optical interfaces, transformer, driver IC and board revision.
 - With the digital output board removed, revealed the native VIA audio codec and normally concealed motherboard audio connections.
-- Recorded the Naim NSb01-09 firmware label and the socket around the chip.
+- Recorded the Naim-labelled firmware device and the socket around the chip.
 - Removed the Naim HD PCI audio card after cutting its retaining cable tie and undoing the rear mounting bracket. Both sides, the VT1724 controller, J400 connector, clock components and socketed device were photographed.
 - Recorded the motherboard F_PANEL1 harness and SATA1 connection. Prior 24 December tracing plus the VIA manual identifies a high-confidence candidate red/white power-button pair (pins 6/8) and orange/white reset pair (pins 10/12), routed to the System Services J302/J303 connectors; exact assignments and continuity remain unverified.
 
 ### Motherboard removal preparation
 
-The owner reported removing the motherboard screws. Six new photographs record exposed mounting positions MH1, MH2, MH3 (beside the ATX power connector) and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard is still shown in the chassis; extraction, fastener specifications and thermal interface construction remain to be documented.
+The owner reported removing the motherboard screws. Six new photographs record exposed mounting positions MH1, MH2, MH3 (beside the ATX power connector) and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard was still shown in the chassis at this earlier stage; later extraction is documented below. Fastener specifications and thermal interface construction remain unverified.
 
 ### Drive connector adhesive
 
@@ -39,6 +39,10 @@ The owner documented the installed front-panel PCB, copper foil, U1 metal-shield
 ### Chassis Issue 3 and internal serial connection
 
 After removing the front bay, the owner documented the exposed chassis flange, holes, standoffs and stamped **ISSUE 3** marking. This identifies the metalwork issue of the inspected example, not the complete unit's serial or date. The detached motherboard-to-System Services serial ribbon cable was photographed from both ends; the owner identified its original motherboard connection as COM2, visibly labelled on the mainboard. The stock VIA pinout was recorded separately from the still-unverified Naim-side electrical mapping. The existing U500 serial-transceiver identification is consistent with this physical interface but its specific traces and protocol remain unverified. Ten additional public photos were archived; the MAC label was cropped from the COM2 photograph. See [chassis](/NaimUnitiServePreservation/hardware/chassis/) and [motherboard](/NaimUnitiServePreservation/hardware/motherboard/) records.
+
+### Motherboard extracted and empty chassis documented
+
+The owner physically removed the VIA motherboard and supplied twenty photographs showing the empty Issue 3 chassis, two raised compressible contact pads bearing impressions, the angle bracket and bonding wire, the removed motherboard with its heatsink attached, and the motherboard reverse side. The underside label independently confirms EPIA-EN15000G. VIA VT6122, VT1625 and ISL6537 markings became visible, along with printed sense-point labels and further capacitor observations. The exact pad composition, dimensions and corresponding board components remain unresolved. No powered tests were carried out. Fifteen selected, de-identified copies are added to the public archive; the faint serial-marking photograph and individual label close-ups are private. See [chassis](/NaimUnitiServePreservation/hardware/chassis/), [motherboard](/NaimUnitiServePreservation/hardware/motherboard/) and [capacitor investigation](/NaimUnitiServePreservation/restoration/motherboard-capacitors/).
 
 ## Evidence and next steps
 

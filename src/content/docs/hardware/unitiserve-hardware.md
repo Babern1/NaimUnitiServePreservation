@@ -10,6 +10,7 @@ Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent
 | --- | --- | --- |
 | [Motherboard](/NaimUnitiServePreservation/hardware/motherboard/) | VIA EPIA-EN15000G Mini-ITX | Board marking |
 | [Chassis](/NaimUnitiServePreservation/hardware/chassis/) | Metalwork marked ISSUE 3 | Stamped revision exposed after removing front bay |
+| Chassis contact arrangement | Large motherboard heatsink, side bracket, two raised padded blocks | Documented after motherboard removal; exact pad contact targets and thermal/insulation requirements unresolved |
 | Processor | VIA C7 at nominal 1.5 GHz | Published motherboard specification |
 | Memory | Transcend 1 GB 2Rx8 DDR2-667 | Module label |
 | Operating system | Windows XP Embedded SP2; recorded release 1.7b | Private file-level evidence; no boot test |
@@ -20,11 +21,13 @@ Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent
 | [PCI audio](/NaimUnitiServePreservation/hardware/pci-audio-card/) | Naim HD PCI Card 01-001-0355_R1, VIA VT1724 | Visible markings, both sides photographed |
 | [Digital output](/NaimUnitiServePreservation/hardware/digital-output/) | UnitiServe Digital Output Board 01-001-0378_R2, 06-001-0249_R2 | Visible markings |
 | [System Services](/NaimUnitiServePreservation/hardware/system-services/) | Naim 01-001-0270_R6, ST ARM controller | Board and chip markings |
-| BIOS | Naim NSb01-09 label on socketed device | Exact underlying flash part and contents unknown |
+| BIOS | Naim-labelled socketed device | Exact underlying flash part and contents unknown |
 
 ## Physical architecture
 
 The motherboard hosts the PCI audio card. Its wide FFC routes to the rear digital output board. A second, narrower FFC links the rear board to System Services. The rear board also carries the BNC and optical outputs and a front-panel J106 harness connection to front-panel PCB J1. The internal motherboard COM2 port is separately cabled to System Services through a grey IDC-style ribbon harness. These links are observed or owner-confirmed physical connections; the electrical signal map has not been verified.
+
+The original motherboard has been removed and photographed on both sides; the original heatsink remains fitted. The two chassis contact pads and bracket require preservation and identification before reassembly.
 
 The VIA motherboard, memory, storage and optical mechanism are recognisable PC-era parts. Naim-specific boards must not be assumed interchangeable with visually similar hardware.
 

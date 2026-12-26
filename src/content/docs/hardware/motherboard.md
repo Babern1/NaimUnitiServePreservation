@@ -13,15 +13,13 @@ After removal of the Naim digital output PCB and PCI card, the original motherbo
 | VIA VT6307S | IEEE 1394 controller |
 | Winbond W83697HG | Legacy Super I/O controller |
 | ICS clock-generator IC | Stock mainboard clock circuitry |
-| Naim NSb01-09, handwritten MP | Label on the socketed firmware device; contents and underlying chip identity unknown |
+| Naim-labelled socketed firmware device | Label on the socketed firmware device; contents and underlying chip identity unknown |
 | BAT1 | Coin-cell holder |
 | F_PANEL1 | Native motherboard front-panel header, near SATA1 |
 | SATA1 | Native SATA data connector, photographed with the cable detached |
 | COM2 | Internal second serial port; owner-confirmed physical cable to Naim System Services board |
 
 ![Native motherboard audio section](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
-
-![Naim-labelled socketed firmware device](/NaimUnitiServePreservation/images/2026-12-26/bios-label.webp)
 
 ![Motherboard I/O area; individual identifying labels permanently obscured](/NaimUnitiServePreservation/images/2026-12-26/motherboard-io.webp)
 
@@ -68,7 +66,7 @@ The harness uses black 2×5-position IDC-style female connectors at both ends wi
 
 ## Motherboard mounting and removal preparation (26 December)
 
-The owner reported removing screws in preparation for removing the motherboard. The PCB remained in the chassis at the photographed stage; full extraction has not yet been documented.
+The owner reported removing screws in preparation for removing the motherboard. The PCB remained in the chassis at that earlier photographed stage; the subsequent extraction is documented below.
 
 - The **MH1** corner mounting hole is exposed beside DIMM1 and BUZZ1; the threaded support is visible through the plated mounting area.
 - The **MH2** mounting hole is exposed near F_PANEL1 and the IDE connector.
@@ -86,6 +84,38 @@ The owner reported removing screws in preparation for removing the motherboard. 
 ![MH3 exposed mounting position adjacent to the ATX connector](/NaimUnitiServePreservation/images/2026-12-26/mh3-mounting-hole.webp)
 
 These photographs establish the mechanical arrangement, not the exact fastener sizes, torque, number of fasteners removed, or thermal interface construction. See the [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for all six removal-stage views.
+
+## Motherboard extracted — 26 December 2026
+
+The owner removed the original motherboard and photographed its rear I/O, heatsink, side profile, reverse side and identifying label. The underside label independently confirms **EPIA-EN15000G**; its individual barcodes, serials and identifying firmware sticker are excluded from the new public copies. The 1.5 GHz VIA C7 is the published specification for this model, not a direct reading of the concealed processor. The rear I/O plate remains attached in the photographs and identifies mouse/keyboard PS/2, serial, VGA, network, four USB ports, composite video and S-Video. The three native 3.5 mm audio sockets are visible beyond the labelled plate.
+
+![Removed motherboard rear I/O plate; identifying labels masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-rear-io.webp)
+
+![Motherboard with machined aluminium heatsink still fitted](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-heatsink.webp)
+
+![Motherboard side profile and heatsink threaded holes; identifiers masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-side.webp)
+
+The heatsink remains installed. The separate bracket and two raised compressible contact pads remain in the chassis; their exact thermal role and contact targets are unverified. See the [chassis inspection](/NaimUnitiServePreservation/hardware/chassis/#motherboard-removed--26-december-2026). The underside was photographed without removing any of its components.
+
+![Full motherboard reverse side, identifying label obscured](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside.webp)
+
+| Visible marking / location | Identification / qualification |
+| --- | --- |
+| U22, VIA Cicada SimpliPHY VT6122 | Gigabit Ethernet controller; confirmed by published VIA EPIA-EN specifications |
+| U18, VIA VT1625 | TV-out encoder; confirmed by published VIA EPIA-EN specifications |
+| U27, ISL6537 CRZ | DDR/DDR2 power regulator/controller; datasheet establishes device function, not actual board voltages |
+| VSS_SENSE1, VCORE_SENSE1 | Printed sense-point names; no powered measurements |
+| ATX through-hole region | Silkscreen identifies individual rail and control names; no pin voltages or continuity measured |
+
+![Reverse-side Ethernet and TV-out ICs and labelled power-connector region](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-network-power.webp)
+
+![Reverse-side regulator region, inductor and memory-slot solder joints](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-regulator.webp)
+
+![Reverse-side sense-point labels and component arrays](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-sense-points.webp)
+
+Pale marks and impressions are visible on the reverse of the board. Their origin and chemical identity are not established by the photos. The fitted capacitors include clearly marked KZG 1500 µF / 6.3 V devices and a black Rubycon 100 µF / 16 V device; one small black radial capacitor near the ATX/inductor cluster shows apparent crust at the vent. See the [capacitor investigation](/NaimUnitiServePreservation/restoration/motherboard-capacitors/) before attempting any powered tests.
+
+Device references: [VIA EPIA-EN Operating Guide v1.21, specification table](https://cdn.viaembedded.com/eol_products/docs/epia-en/operating_guide/OG_EPIA-EN_121.pdf#page=5); [Renesas ISL6537 datasheet](https://www.renesas.com/en/document/dst/isl6537-datasheet).
 
 ## References
 

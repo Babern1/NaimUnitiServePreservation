@@ -118,7 +118,6 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Original motherboard audio circuitry](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
 - 2026-12-26: [Motherboard I/O area (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/motherboard-io.webp)
 - 2026-12-26: [Ethernet jack (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/ethernet-jack.webp)
-- 2026-12-26: [Socketed Naim-labelled firmware chip](/NaimUnitiServePreservation/images/2026-12-26/bios-label.webp)
 
 ## Motherboard mounting and removal preparation
 
@@ -130,6 +129,31 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Aluminium heatsink angle bracket and remaining base nuts](/NaimUnitiServePreservation/images/2026-12-26/heatsink-angle-bracket.webp)
 - 2026-12-26: [MH1 mounting hole beside DIMM1 and BUZZ1](/NaimUnitiServePreservation/images/2026-12-26/mh1-mounting-hole.webp)
 - 2026-12-26: [MH3 mounting hole beside 20-pin ATX connector](/NaimUnitiServePreservation/images/2026-12-26/mh3-mounting-hole.webp)
+
+## Chassis and motherboard after extraction
+
+![Empty chassis with original contact pads and mounting arrangement; identifying areas masked](/NaimUnitiServePreservation/images/2026-12-26/chassis-empty.webp)
+
+- 2026-12-26: [Empty chassis, with serial-identifying areas masked](/NaimUnitiServePreservation/images/2026-12-26/chassis-empty.webp)
+- 2026-12-26: [Close-up of pad with component impressions](/NaimUnitiServePreservation/images/2026-12-26/chassis-pad-closeup.webp)
+- 2026-12-26: [Side angle bracket, bonding wire and DC/DC assembly](/NaimUnitiServePreservation/images/2026-12-26/chassis-side-bracket.webp)
+- 2026-12-26: [Both raised chassis pad blocks](/NaimUnitiServePreservation/images/2026-12-26/chassis-contact-pads.webp)
+
+![Original motherboard underside; individual label masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside.webp)
+
+- 2026-12-26: [Removed motherboard rear I/O plate, identifying labels masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-rear-io.webp)
+- 2026-12-26: [Motherboard heatsink and capacitor cluster](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-heatsink.webp)
+- 2026-12-26: [Side profile, heatsink and connector clearance; identifiers masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-removed-side.webp)
+- 2026-12-26: [Full motherboard underside, identifier cropped or masked](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside.webp)
+- 2026-12-26: [Network/TV encoder and power region](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-network-power.webp)
+- 2026-12-26: [TV encoder, Ethernet controller and adjacent circuitry](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-tv-encoder.webp)
+- 2026-12-26: [VT6122 and neighbouring components](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-network-detail.webp)
+- 2026-12-26: [Reverse-side logic area and solder joints](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-logic.webp)
+- 2026-12-26: [Regulator and memory-connector region](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-regulator.webp)
+- 2026-12-26: [Component arrays and regulator area](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-component-array.webp)
+- 2026-12-26: [VSS_SENSE1, VCORE_SENSE1 and component arrays](/NaimUnitiServePreservation/images/2026-12-26/motherboard-underside-sense-points.webp)
+
+Fifteen selected public photographs from the twenty-photo extraction batch are included. Redundant views, close-ups of unique labels and the dedicated faint chassis-serial photograph remain private; public images are cropped or permanently masked where needed.
 
 ## Naim HD PCI Card
 
