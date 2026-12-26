@@ -89,6 +89,7 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Mounting hole adjacent to original audio connections](/NaimUnitiServePreservation/images/2026-12-26/audio-corner-mounting-hole.webp)
 - 2026-12-26: [Aluminium heatsink angle bracket and remaining base nuts](/NaimUnitiServePreservation/images/2026-12-26/heatsink-angle-bracket.webp)
 - 2026-12-26: [MH1 mounting hole beside DIMM1 and BUZZ1](/NaimUnitiServePreservation/images/2026-12-26/mh1-mounting-hole.webp)
+- 2026-12-26: [MH3 mounting hole beside 20-pin ATX connector](/NaimUnitiServePreservation/images/2026-12-26/mh3-mounting-hole.webp)
 
 ## Naim HD PCI Card
 

@@ -49,6 +49,7 @@ The owner reported removing screws in preparation for removing the motherboard. 
 
 - The **MH1** corner mounting hole is exposed beside DIMM1 and BUZZ1; the threaded support is visible through the plated mounting area.
 - The **MH2** mounting hole is exposed near F_PANEL1 and the IDE connector.
+- The **MH3** mounting hole is exposed beside the disconnected 20-pin ATX power connector, near the rear PS/2 connector and radial electrolytic capacitors.
 - Another plated mounting hole is exposed at the native audio corner, next to F_AUDIO1 and the VT1618 audio codec. Its reference designation is not legible in this view.
 - The large aluminium heatsink assembly ends at an angle bracket with two vacant face holes. Two base nuts and their washers remain fitted. A separate rear panel fastener is photographed still in position.
 - The spring-like heatsink retaining hardware remains visible. The original relative arrangement of the heatsink, bracket, spacers and chassis should be recorded before disturbing further hardware.
@@ -59,7 +60,9 @@ The owner reported removing screws in preparation for removing the motherboard. 
 
 ![MH2 exposed mounting position](/NaimUnitiServePreservation/images/2026-12-26/mh2-mounting-hole.webp)
 
-These photographs establish the mechanical arrangement, not the exact fastener sizes, torque, number of fasteners removed, or thermal interface construction. See the [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for all five removal-stage views.
+![MH3 exposed mounting position adjacent to the ATX connector](/NaimUnitiServePreservation/images/2026-12-26/mh3-mounting-hole.webp)
+
+These photographs establish the mechanical arrangement, not the exact fastener sizes, torque, number of fasteners removed, or thermal interface construction. See the [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for all six removal-stage views.
 
 ## References
 

@@ -26,7 +26,7 @@ Following the [20 December initial inspection](/NaimUnitiServePreservation/resea
 
 ### Motherboard removal preparation
 
-The owner reported removing the motherboard screws. Five new photographs record exposed mounting positions MH1, MH2 and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard is still shown in the chassis; extraction, fastener specifications and thermal interface construction remain to be documented.
+The owner reported removing the motherboard screws. Six new photographs record exposed mounting positions MH1, MH2, MH3 (beside the ATX power connector) and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard is still shown in the chassis; extraction, fastener specifications and thermal interface construction remain to be documented.
 
 ## Evidence and next steps
 
