@@ -8,4 +8,6 @@ The archive sets were reassembled and integrity checked on working copies. They 
 
 The original installation contains multiple cooperating application/service components and firmware-related files. This reinforces the need to preserve the complete original installation along with the physical unit. Static identification does not establish live behaviour, restore capability or hardware compatibility.
 
+Subsequent physical inspection on 26 December established the original internal motherboard COM2 ribbon harness to the [System Services PCB](/NaimUnitiServePreservation/hardware/system-services/). This is a hardware clue for future analysis of the installed service software, not proof that a particular application opens a specific Windows device, serial configuration or protocol. Preserve the original installation and identify its actual port configuration before attempting communication.
+
 This public archive documents the original appliance as supplied. It does not distribute proprietary software, firmware, operating-system images, private data, command catalogues or disk backups.

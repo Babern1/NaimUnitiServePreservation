@@ -9,6 +9,7 @@ Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent
 | Component | Identification | Evidence / qualification |
 | --- | --- | --- |
 | [Motherboard](/NaimUnitiServePreservation/hardware/motherboard/) | VIA EPIA-EN15000G Mini-ITX | Board marking |
+| [Chassis](/NaimUnitiServePreservation/hardware/chassis/) | Metalwork marked ISSUE 3 | Stamped revision exposed after removing front bay |
 | Processor | VIA C7 at nominal 1.5 GHz | Published motherboard specification |
 | Memory | Transcend 1 GB 2Rx8 DDR2-667 | Module label |
 | Operating system | Windows XP Embedded SP2; recorded release 1.7b | Private file-level evidence; no boot test |
@@ -23,7 +24,7 @@ Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent
 
 ## Physical architecture
 
-The motherboard hosts the PCI audio card. Its wide FFC routes to the rear digital output board. A second, narrower FFC links the rear board to System Services. The rear board also carries the BNC and optical outputs and a front-panel J106 harness connection to front-panel PCB J1. These links are observed physical connections; the electrical signal map has not been verified.
+The motherboard hosts the PCI audio card. Its wide FFC routes to the rear digital output board. A second, narrower FFC links the rear board to System Services. The rear board also carries the BNC and optical outputs and a front-panel J106 harness connection to front-panel PCB J1. The internal motherboard COM2 port is separately cabled to System Services through a grey IDC-style ribbon harness. These links are observed or owner-confirmed physical connections; the electrical signal map has not been verified.
 
 The VIA motherboard, memory, storage and optical mechanism are recognisable PC-era parts. Naim-specific boards must not be assumed interchangeable with visually similar hardware.
 

@@ -17,6 +17,7 @@ After removal of the Naim digital output PCB and PCI card, the original motherbo
 | BAT1 | Coin-cell holder |
 | F_PANEL1 | Native motherboard front-panel header, near SATA1 |
 | SATA1 | Native SATA data connector, photographed with the cable detached |
+| COM2 | Internal second serial port; owner-confirmed physical cable to Naim System Services board |
 
 ![Native motherboard audio section](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
 
@@ -42,6 +43,28 @@ Reference: [VIA EPIA-EN User's Manual v1.10, F_PANEL header](https://www.tekwind
 ![Motherboard front-panel harness](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header-connected.webp)
 
 The native audio codec is distinct from the [Naim PCI audio card](/NaimUnitiServePreservation/hardware/pci-audio-card/). No tests have established whether native audio can operate in the original software environment.
+
+## COM2 internal serial connection — 26 December 2026
+
+The owner identified the removed grey ribbon cable as the original interconnection from the motherboard to the [Naim System Services board](/NaimUnitiServePreservation/hardware/system-services/). The motherboard-side photograph clearly identifies the connected header as **COM2**, between the rear VGA/COM1 area and the 20-pin ATX connector, next to JLPC. COM2 is a two-row, five-position footprint with nine pins and a missing/key position; it is distinct from the rear COM1 connector and the F_PANEL1 power/reset harness.
+
+![Motherboard COM2 header; MAC label cropped](/NaimUnitiServePreservation/images/2026-12-26/motherboard-com2-header.webp)
+
+The stock VIA EPIA-EN user manual, chapter 2, page 20, documents the header as follows (motherboard signal names, **not** a System Services pinout):
+
+| Pin | Signal | Pin | Signal |
+| ---: | --- | ---: | --- |
+| 1 | DCD | 2 | SIN (RX) |
+| 3 | SOUT (TX) | 4 | DTR |
+| 5 | GND | 6 | DSR |
+| 7 | RTS | 8 | CTS |
+| 9 | RI | 10 | Key / no signal |
+
+Reference: [VIA EPIA-EN User's Manual v1.10, Serial Port Connector: COM 2](https://www.tekwind.co.jp/_img/pdf/EPIA-EN_User%27s_Manual_v.1.10.pdf#page=28).
+
+![Original detached serial ribbon harness](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-complete.webp)
+
+The harness uses black 2×5-position IDC-style female connectors at both ends with a grey bonded-wire ribbon, red/magenta edge stripe, and visible 28 AWG, 105°C, CSA and AWM markings. The exact cable type/approval number is not fully legible. Preserve connector orientation and the original cable. The physical routing is owner-confirmed, but cable continuity, the System Services connector reference, pin numbering at that end, which signal lines are used, voltage levels, baud rate, framing and Windows logical COM assignment remain unverified. Do not assume the cable is straight-through or connect a TTL UART adapter merely on the basis of its physical connector.
 
 ## Motherboard mounting and removal preparation (26 December)
 

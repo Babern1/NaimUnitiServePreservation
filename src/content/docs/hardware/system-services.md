@@ -8,7 +8,7 @@ The separate Naim System Services PCB was documented in the 24–26 December ses
 | Marking | Identification / qualification |
 | --- | --- |
 | STR912FAW44X6 | ST ARM9-family embedded flash microcontroller; exact application and firmware untested |
-| U500 | MAX3250CAI, isolated serial-transceiver type; physical host-side transport and pinout still require verification |
+| U500 | MAX3250CAI, isolated serial-transceiver type; candidate for internal motherboard COM2 path, routing to device not yet traced |
 | U400 / U401 | MM74HC14M Schmitt-trigger inverter devices |
 | U605 | Marking consistent with a serial EEPROM in the 24LC64 family; not confirmed |
 | U602 | LM1117-family adjustable regulator candidate; output voltage and exact device not measured |
@@ -23,5 +23,13 @@ The separate Naim System Services PCB was documented in the 24–26 December ses
 ![Underside of system-services board](/NaimUnitiServePreservation/images/2026-12-25/service-board.webp)
 
 The board appears dedicated to appliance-specific services/control. The red/white and orange/white pairs are likely the motherboard power-button and reset circuits, respectively; see the [F_PANEL1 candidate mapping](/NaimUnitiServePreservation/hardware/motherboard/#f_panel1-powerreset-harness). The exact J302/J303 mapping needs unpowered continuity confirmation. Inspection of the original installation corroborates the existence of separate service software and firmware-related components, but it does not demonstrate a specific hardware interface or verified firmware restoration. No readout, programming, powered measurement or pinout test has occurred.
+
+## Internal host serial connection — 26 December 2026
+
+The owner identified the original grey ribbon harness between the PC motherboard and this board. The motherboard socket is visibly labelled **COM2**, consistent with the VIA manual's documented second serial port. See the [COM2 motherboard pinout](/NaimUnitiServePreservation/hardware/motherboard/#com2-internal-serial-connection--26-december-2026) for the stock signals. The ribbon terminates in dual-row 2×5-position IDC-style plugs with a coloured orientation stripe.
+
+![Complete original detached serial ribbon harness](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-complete.webp)
+
+This physical connection is consistent with the existing U500 isolated serial-transceiver identification and strengthens the hypothesis that the PC communicates with the embedded System Services controller via an internal serial interface. The specific System Services header designation, cable continuity, connection to U500, serial settings and messages remain to be established. The rear-panel COM1 is a separate motherboard interface and should not be conflated with this internal path. This does not establish that any particular software component uses COM2 or which protocol it carries.
 
 Reference: [ST STR912FAW44](https://www.st.com/en/microcontrollers-microprocessors/str912faw44.html).

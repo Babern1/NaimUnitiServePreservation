@@ -29,6 +29,7 @@ The PC motherboard also has its own F_PANEL1 connection, distinct from the Naim 
 | System Services J402 ↔ rear digital output J102 | 14 positions |
 | Digital output J106 ↔ front-panel J1 harness | Eight positions; physical link, not verified pin map |
 | Motherboard F_PANEL1 ↔ System Services J302/J303 | Four wires; two candidate switch pairs, power and reset; exact daughterboard assignments unresolved |
+| Motherboard COM2 ↔ System Services board (connector reference unresolved) | Owner-confirmed physical serial harness; 2×5 IDC-style plugs, no measured pin map |
 | Motherboard SATA1 ↔ SATA data cable | Photographed detached |
 
 This is a record of physical routing, not a circuit diagram or an instruction to connect unidentified pins.

@@ -79,6 +79,26 @@ Click an image link to inspect the larger view.
 
 [Detailed front-panel PCB record](/NaimUnitiServePreservation/hardware/front-panel-pcb/).
 
+## Chassis — Issue 3 and detached front bay
+
+![Metalwork revision stamp](/NaimUnitiServePreservation/images/2026-12-26/chassis-issue3-stamp.webp)
+
+- 2026-12-26: [Chassis inner front flange and mounting arrangement](/NaimUnitiServePreservation/images/2026-12-26/chassis-issue3-side.webp)
+- 2026-12-26: [Exposed chassis base and drive area](/NaimUnitiServePreservation/images/2026-12-26/chassis-issue3-base.webp)
+- 2026-12-26: [ISSUE 3 metal revision stamp](/NaimUnitiServePreservation/images/2026-12-26/chassis-issue3-stamp.webp)
+- 2026-12-26: [Front chassis metalwork with fascia and optical bay removed](/NaimUnitiServePreservation/images/2026-12-26/chassis-front-opening.webp)
+
+## Motherboard COM2 serial harness
+
+![Motherboard COM2 header, MAC label removed](/NaimUnitiServePreservation/images/2026-12-26/motherboard-com2-header.webp)
+
+- 2026-12-26: [Serial ribbon cable marking and IDC plug](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-marking.webp)
+- 2026-12-26: [Serial cable connector mating face](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-connector-face.webp)
+- 2026-12-26: [Other serial connector mating-face view](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-other-face.webp)
+- 2026-12-26: [Serial ribbon cable 28 AWG and 105°C marking](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-wire-rating.webp)
+- 2026-12-26: [Complete disconnected serial ribbon cable](/NaimUnitiServePreservation/images/2026-12-26/com2-ribbon-complete.webp)
+- 2026-12-26: [Motherboard COM2 header (MAC label cropped)](/NaimUnitiServePreservation/images/2026-12-26/motherboard-com2-header.webp)
+
 ## Digital output PCB
 
 ![Digital output board optical side](/NaimUnitiServePreservation/images/2026-12-26/digital-optical-overview.webp)
