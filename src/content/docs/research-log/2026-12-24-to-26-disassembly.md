@@ -24,6 +24,10 @@ Following the [20 December initial inspection](/NaimUnitiServePreservation/resea
 - Removed the Naim HD PCI audio card after cutting its retaining cable tie and undoing the rear mounting bracket. Both sides, the VT1724 controller, J400 connector, clock components and socketed device were photographed.
 - Recorded the motherboard F_PANEL1 harness and SATA1 connection. Prior 24 December tracing plus the VIA manual identifies a high-confidence candidate red/white power-button pair (pins 6/8) and orange/white reset pair (pins 10/12), routed to the System Services J302/J303 connectors; exact assignments and continuity remain unverified.
 
+### Motherboard removal preparation
+
+The owner reported removing the motherboard screws. Five new photographs record exposed mounting positions MH1, MH2 and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard is still shown in the chassis; extraction, fastener specifications and thermal interface construction remain to be documented.
+
 ## Evidence and next steps
 
 See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.

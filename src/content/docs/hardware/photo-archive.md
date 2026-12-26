@@ -71,7 +71,7 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Complete rear digital output board underside](/NaimUnitiServePreservation/images/2026-12-26/digital-board-full-underside.webp)
 - 2026-12-26: [Digital output pulse transformer and adjacent components](/NaimUnitiServePreservation/images/2026-12-26/digital-transformer.webp)
 
-## Motherboard after board removal
+## Motherboard after daughterboard removal
 
 ![Original motherboard audio circuitry](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
 
@@ -79,6 +79,16 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Motherboard I/O area (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/motherboard-io.webp)
 - 2026-12-26: [Ethernet jack (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/ethernet-jack.webp)
 - 2026-12-26: [Socketed Naim-labelled firmware chip](/NaimUnitiServePreservation/images/2026-12-26/bios-label.webp)
+
+## Motherboard mounting and removal preparation
+
+![Heatsink angle bracket after screw removal](/NaimUnitiServePreservation/images/2026-12-26/heatsink-angle-bracket.webp)
+
+- 2026-12-26: [Rear panel fastener (adjacent identifying label masked)](/NaimUnitiServePreservation/images/2026-12-26/rear-panel-fastener.webp)
+- 2026-12-26: [MH2 mounting hole near F_PANEL1](/NaimUnitiServePreservation/images/2026-12-26/mh2-mounting-hole.webp)
+- 2026-12-26: [Mounting hole adjacent to original audio connections](/NaimUnitiServePreservation/images/2026-12-26/audio-corner-mounting-hole.webp)
+- 2026-12-26: [Aluminium heatsink angle bracket and remaining base nuts](/NaimUnitiServePreservation/images/2026-12-26/heatsink-angle-bracket.webp)
+- 2026-12-26: [MH1 mounting hole beside DIMM1 and BUZZ1](/NaimUnitiServePreservation/images/2026-12-26/mh1-mounting-hole.webp)
 
 ## Naim HD PCI Card
 

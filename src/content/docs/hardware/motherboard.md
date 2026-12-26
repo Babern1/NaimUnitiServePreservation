@@ -43,6 +43,24 @@ Reference: [VIA EPIA-EN User's Manual v1.10, F_PANEL header](https://www.tekwind
 
 The native audio codec is distinct from the [Naim PCI audio card](/NaimUnitiServePreservation/hardware/pci-audio-card/). No tests have established whether native audio can operate in the original software environment.
 
+## Motherboard mounting and removal preparation (26 December)
+
+The owner reported removing screws in preparation for removing the motherboard. The PCB remained in the chassis at the photographed stage; full extraction has not yet been documented.
+
+- The **MH1** corner mounting hole is exposed beside DIMM1 and BUZZ1; the threaded support is visible through the plated mounting area.
+- The **MH2** mounting hole is exposed near F_PANEL1 and the IDE connector.
+- Another plated mounting hole is exposed at the native audio corner, next to F_AUDIO1 and the VT1618 audio codec. Its reference designation is not legible in this view.
+- The large aluminium heatsink assembly ends at an angle bracket with two vacant face holes. Two base nuts and their washers remain fitted. A separate rear panel fastener is photographed still in position.
+- The spring-like heatsink retaining hardware remains visible. The original relative arrangement of the heatsink, bracket, spacers and chassis should be recorded before disturbing further hardware.
+
+![Heatsink angle bracket, two empty face screw positions and fitted base nuts](/NaimUnitiServePreservation/images/2026-12-26/heatsink-angle-bracket.webp)
+
+![MH1 exposed mounting position](/NaimUnitiServePreservation/images/2026-12-26/mh1-mounting-hole.webp)
+
+![MH2 exposed mounting position](/NaimUnitiServePreservation/images/2026-12-26/mh2-mounting-hole.webp)
+
+These photographs establish the mechanical arrangement, not the exact fastener sizes, torque, number of fasteners removed, or thermal interface construction. See the [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for all five removal-stage views.
+
 ## References
 
 - [VIA EPIA EN operating guide](https://resources.mini-box.com/online/MBD-V-EN15000G/MBD-V-EN15000G-manual.pdf)
