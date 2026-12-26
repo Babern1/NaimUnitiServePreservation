@@ -53,7 +53,19 @@ Click an image link to inspect the larger view.
 - [C600 and unpopulated sites; stickers masked](/NaimUnitiServePreservation/images/2026-12-26/services-r6-c600-dnf.webp)
 - [Schmitt-trigger inverters and S600](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u400-u401-switch.webp)
 
-See the [provisional component inventory](/NaimUnitiServePreservation/hardware/system-services-components/) for decoded markings, unresolved references and the CSV. The sixteen originals remain private; public copies are cropped or permanently masked where necessary.
+See the [provisional component inventory](/NaimUnitiServePreservation/hardware/system-services-components/) for decoded markings, unresolved references and the CSV. The sixteen component-side originals remain private; public copies are cropped or permanently masked where necessary.
+
+### System Services R6 reverse-side component-value close-ups
+
+- [Driver IC U502 and resistor rows](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-driver.webp)
+- [Reverse board overview, inspection marks masked](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-eeprom-overview.webp)
+- [U501 EEPROM marking and B600-DNF](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-eeprom-marking.webp)
+- [D401/D402 and resistor markings](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-diode-resistors.webp)
+- [Ceramic capacitor and DNF resistor detail](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-dnf-capacitors.webp)
+- [Q300–Q302, C606 and resistor markings](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-transistors.webp)
+- [U501 and adjacent lower resistor group](/NaimUnitiServePreservation/images/2026-12-26/services-r6-reverse-eeprom-resistors.webp)
+
+All seven reverse-side originals remain private; public copies are cropped, metadata stripped and inspection marks masked where appropriate. The combined component inventory uses both sides of the same PCB.
 
 ## Flat flexible cables
 

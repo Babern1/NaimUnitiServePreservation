@@ -48,6 +48,10 @@ The owner physically removed the VIA motherboard and supplied twenty photographs
 
 The owner supplied sixteen additional macro photographs of the System Services PCB. The marked electrolytic cans match Panasonic FK 10 µF / 35 V; nine are visible. The clearer U605 code and package match the NC7S32 logic OR gate, correcting the original EEPROM hypothesis. The U602 N03A marking matches the adjustable LM1117 family, with U603 a candidate. The 25.000 MHz crystal, MAX3250CAI, MM74HC14M logic and numerous resistor codes are documented. A provisional, photograph-linked [component inventory](/NaimUnitiServePreservation/hardware/system-services-components/) and CSV record confirmed markings separately from unresolved positions and candidate identifications. No powered measurements or replacement validation were performed. All sixteen public copies omit potentially identifying inspection marks.
 
+### System Services reverse-side component-value survey
+
+Seven further macro photographs reveal U501, Microchip 24LC64-I/SN (64 kbit / 8 KiB I²C EEPROM), and U502, TI ULN2004A (seven-channel Darlington array). Two additional Panasonic FK 10 µF / 35 V cans at C510 and C606 bring the visible total to eleven. 37 further fitted resistor values, additional unmarked ceramic capacitor positions, semiconductor codes and seven explicitly DNF reverse-side positions were added to the existing [component inventory](/NaimUnitiServePreservation/hardware/system-services-components/). The actual EEPROM contents, board supply, driver loads and circuit routing are unknown; no readout or measurements were performed. Seven cropped/de-identified photographs were added to the public archive. The originals remain private.
+
 ## Evidence and next steps
 
 See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.
