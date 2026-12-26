@@ -22,7 +22,7 @@ Following the [20 December initial inspection](/NaimUnitiServePreservation/resea
 - With the digital output board removed, revealed the native VIA audio codec and normally concealed motherboard audio connections.
 - Recorded the Naim NSb01-09 firmware label and the socket around the chip.
 - Removed the Naim HD PCI audio card after cutting its retaining cable tie and undoing the rear mounting bracket. Both sides, the VT1724 controller, J400 connector, clock components and socketed device were photographed.
-- Recorded the motherboard F_PANEL1 harness and SATA1 connection.
+- Recorded the motherboard F_PANEL1 harness and SATA1 connection. Prior 24 December tracing plus the VIA manual identifies a high-confidence candidate red/white power-button pair (pins 6/8) and orange/white reset pair (pins 10/12), routed to the System Services J302/J303 connectors; exact assignments and continuity remain unverified.
 
 ## Evidence and next steps
 

@@ -19,7 +19,7 @@ Further photographs show the narrow front-panel PCB, transparent optical/mechani
 
 ![Front panel detail](/NaimUnitiServePreservation/images/2026-12-26/front-panel-detail.webp)
 
-The PC motherboard also has its own F_PANEL1 connection, distinct from the Naim daughterboard connectors. Connector pinouts and signal voltages are not yet verified.
+The PC motherboard also has its own F_PANEL1 connection, distinct from the Naim daughterboard connectors. Prior tracing and the VIA manual support two motherboard switch-input pairs: red/white (F_PANEL1 pins 6/8, power button) and orange/white (pins 10/12, reset). These wire assignments are high-confidence candidates, pending continuity confirmation; see the [motherboard page](/NaimUnitiServePreservation/hardware/motherboard/). Signal voltages have not been measured.
 
 ## Physical wiring summary
 
@@ -28,7 +28,7 @@ The PC motherboard also has its own F_PANEL1 connection, distinct from the Naim 
 | PCI card J400 ↔ rear digital output board wide FFC | 26 positions |
 | System Services J402 ↔ rear digital output J102 | 14 positions |
 | Digital output J106 ↔ front-panel harness | Eight positions |
-| Motherboard F_PANEL1 ↔ original wire harness | Four fitted wires visible; function unresolved |
+| Motherboard F_PANEL1 ↔ System Services J302/J303 | Four wires; two candidate switch pairs, power and reset; exact daughterboard assignments unresolved |
 | Motherboard SATA1 ↔ SATA data cable | Photographed detached |
 
 This is a record of physical routing, not a circuit diagram or an instruction to connect unidentified pins.

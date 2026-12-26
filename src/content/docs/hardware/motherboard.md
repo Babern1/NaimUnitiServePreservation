@@ -24,7 +24,20 @@ After removal of the Naim digital output PCB and PCI card, the original motherbo
 
 ![Motherboard I/O area; individual identifying labels permanently obscured](/NaimUnitiServePreservation/images/2026-12-26/motherboard-io.webp)
 
-The fitted front-panel connector was documented before and after disconnection. The photographed white, orange, white and red conductors occupy four adjacent positions on one row; motherboard silkscreen includes HDD, power LED, PWR and reset. These observations do not establish the conductor functions or Naim harness pinout. Do not jumper or connect an unknown signal on that basis.
+## F_PANEL1 power/reset harness
+
+Earlier cable tracing on 24 December associated the orange/white and red/white wire pairs with J302/J303 on the Naim System Services board; the 26 December photograph shows their positions on the motherboard. The stock VIA EPIA-EN manual, section “Case Connector: F_PANEL”, confirms the motherboard header signals. Combining the photographs and prior tracing gives this high-confidence candidate mapping:
+
+| Wire | F_PANEL1 pin | Motherboard signal |
+| --- | ---: | --- |
+| Red | 6 | PW_BN (power button input) |
+| White, paired with red | 8 | GND |
+| Orange | 10 | RST_SW (reset input) |
+| White, paired with orange | 12 | GND |
+
+These are the PC power-button and reset-button signal pairs, not the ATX PS_ON# power-supply control or the LED outputs. The likely purpose is Naim System Services control of motherboard power state and reset. The stock pin functions are documented by VIA; the actual fitted cable-to-pin mapping and assignment of each pair to J302 versus J303 remain inferred until checked by unpowered continuity testing. Do not jumper or energise unverified connections.
+
+Reference: [VIA EPIA-EN User's Manual v1.10, F_PANEL header](https://www.tekwind.co.jp/_img/pdf/EPIA-EN_User%27s_Manual_v.1.10.pdf#page=25).
 
 ![Motherboard front-panel harness](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header-connected.webp)
 
