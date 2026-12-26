@@ -32,6 +32,10 @@ The owner reported removing the motherboard screws. Six new photographs record e
 
 During drive disconnection, the original SATA data and power connectors were found to be strongly secured with very rubbery yellow/amber adhesive that resisted cutting. The owner photographed the removed material and the unplugged connector assemblies with residue. The adhesive appears to serve a mechanical retention role, but its chemical type and specification have not been established. See the [storage and optical drive page](/NaimUnitiServePreservation/hardware/storage-and-optical/).
 
+### Front fascia PCB close-ups
+
+The owner documented the installed front-panel PCB, copper foil, U1 metal-shielded module, component markings and disconnected eight-way ribbon-wire plug. J1 and its pin-1 marking are visible; this is the front-panel end of the previously observed J106 harness. The `1010` six-pin device matches the AT42QT1010 capacitive-touch sensor's official package marking; the shaped copper foil is a likely touch electrode, pending continuity verification. Naim documentation confirms logo-based eject and shutdown functions. Twelve selected public photographs are archived, with identifying stamps cropped out and the Windows XP Embedded label view kept private. See the [front-panel PCB record](/NaimUnitiServePreservation/hardware/front-panel-pcb/).
+
 ## Evidence and next steps
 
 See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.

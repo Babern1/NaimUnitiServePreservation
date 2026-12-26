@@ -13,7 +13,7 @@ The original rear digital output board was removed and photographed on 26 Decemb
 | J104 | BNC coaxial output assembly, adjacent to J105 mounting bracket |
 | Wider FFC socket | 26-position physical link to Naim PCI card J400 |
 | J102 | 14-position FFC socket, physical link to System Services J402 |
-| J106 | Eight-position harness connector, associated with front-panel wiring |
+| J106 | Eight-position harness connector, associated with [front-panel PCB J1](/NaimUnitiServePreservation/hardware/front-panel-pcb/); signal map unverified |
 | J103 | Six-position header; no harness observed here in inspected configuration |
 | J107 | Two-position white connector; function unresolved |
 

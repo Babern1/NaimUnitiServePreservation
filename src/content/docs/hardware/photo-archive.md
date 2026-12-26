@@ -62,6 +62,23 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [Motherboard front-panel header and SATA1](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header.webp)
 - 2026-12-26: [Motherboard harness fitted](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header-connected.webp)
 
+### Front-panel PCB and harness close-ups
+
+- 2026-12-26: [J1 connector, copper foil and central module](/NaimUnitiServePreservation/images/2026-12-26/front-panel-j1-oblique.webp)
+- 2026-12-26: [J1 side view and partial PCB marking](/NaimUnitiServePreservation/images/2026-12-26/front-panel-j1-side.webp)
+- 2026-12-26: [Longitudinal PCB view](/NaimUnitiServePreservation/images/2026-12-26/front-panel-pcb-longitudinal.webp)
+- 2026-12-26: [Tabbed ON Semiconductor package and small devices](/NaimUnitiServePreservation/images/2026-12-26/front-panel-pcb-component-side.webp)
+- 2026-12-26: [Central U1 module and component layout](/NaimUnitiServePreservation/images/2026-12-26/front-panel-u1-overview.webp)
+- 2026-12-26: [Central module and copper foil](/NaimUnitiServePreservation/images/2026-12-26/front-panel-u1-copper.webp)
+- 2026-12-26: [Active devices and capacitor markings](/NaimUnitiServePreservation/images/2026-12-26/front-panel-active-components.webp)
+- 2026-12-26: [J1 pin-1 marking and 1010 IC](/NaimUnitiServePreservation/images/2026-12-26/front-panel-j1-pin1.webp)
+- 2026-12-26: [Installed PCB and transparent supports](/NaimUnitiServePreservation/images/2026-12-26/front-panel-installed.webp)
+- 2026-12-26: [Optical drive and front PCB on fascia (identifying stamp cropped)](/NaimUnitiServePreservation/images/2026-12-26/front-panel-optical-and-pcb.webp)
+- 2026-12-26: [Eight-conductor ribbon wire termination and red edge](/NaimUnitiServePreservation/images/2026-12-26/front-panel-harness-termination.webp)
+- 2026-12-26: [Eight-position cable plug mating face](/NaimUnitiServePreservation/images/2026-12-26/front-panel-harness-mating-face.webp)
+
+[Detailed front-panel PCB record](/NaimUnitiServePreservation/hardware/front-panel-pcb/).
+
 ## Digital output PCB
 
 ![Digital output board optical side](/NaimUnitiServePreservation/images/2026-12-26/digital-optical-overview.webp)

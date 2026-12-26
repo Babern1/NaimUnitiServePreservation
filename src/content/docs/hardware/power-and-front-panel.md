@@ -13,7 +13,7 @@ Rear input and switch wiring have been photographed. Red, yellow, black, white a
 
 ## Front panel — 26 December 2026
 
-Further photographs show the narrow front-panel PCB, transparent optical/mechanical features, and wiring. The clear features are consistent with light guides, but their exact optical path and the purpose of the copper-coloured feature remain uncertain. An eight-position connector on the digital output board (J106) is associated with the front-panel harness.
+Further photographs show the narrow front-panel PCB, transparent optical/mechanical features, and wiring. The clear features are consistent with light guides, but their exact optical path and the purpose of the copper-coloured feature remain uncertain. An eight-position connector on the digital output board (J106) is associated with the front-panel harness, whose physical front-panel connector is now identified as J1. The IC marked 1010 is a high-confidence match for the AT42QT1010 capacitive touch sensor; the copper foil is a strong candidate for its electrode. See the [front-panel PCB and harness record](/NaimUnitiServePreservation/hardware/front-panel-pcb/) for the photos, component markings, datasheet and outstanding electrical checks.
 
 ![Front panel assembly](/NaimUnitiServePreservation/images/2026-12-26/front-panel.webp)
 
@@ -27,7 +27,7 @@ The PC motherboard also has its own F_PANEL1 connection, distinct from the Naim 
 | --- | --- |
 | PCI card J400 ↔ rear digital output board wide FFC | 26 positions |
 | System Services J402 ↔ rear digital output J102 | 14 positions |
-| Digital output J106 ↔ front-panel harness | Eight positions |
+| Digital output J106 ↔ front-panel J1 harness | Eight positions; physical link, not verified pin map |
 | Motherboard F_PANEL1 ↔ System Services J302/J303 | Four wires; two candidate switch pairs, power and reset; exact daughterboard assignments unresolved |
 | Motherboard SATA1 ↔ SATA data cable | Photographed detached |
 
