@@ -52,6 +52,10 @@ The owner supplied sixteen additional macro photographs of the System Services P
 
 Seven further macro photographs reveal U501, Microchip 24LC64-I/SN (64 kbit / 8 KiB I²C EEPROM), and U502, TI ULN2004A (seven-channel Darlington array). Two additional Panasonic FK 10 µF / 35 V cans at C510 and C606 bring the visible total to eleven. 37 further fitted resistor values, additional unmarked ceramic capacitor positions, semiconductor codes and seven explicitly DNF reverse-side positions were added to the existing [component inventory](/NaimUnitiServePreservation/hardware/system-services-components/). The actual EEPROM contents, board supply, driver loads and circuit routing are unknown; no readout or measurements were performed. Seven cropped/de-identified photographs were added to the public archive. The originals remain private.
 
+### Digital Output Board R2 component-value survey
+
+Thirteen further macro photographs cover the Digital Output Board component side and reverse. They establish two 10 µF / 35 V molded tantalum capacitors, fourteen marked resistor values (one reference provisional), a fitted zero-ohm link at C106 and the J101 designation of the 26-position PCI-side FFC connector. The new photos also document U101 DS26LS31CM and T400 DA101MC markings. Six unmarked chip capacitors, two banded components and five empty positions were recorded without guessing values; the reverse photos show no additional fitted surface-mount parts. A photograph-linked [component inventory and CSV](/NaimUnitiServePreservation/hardware/digital-output/#component-value-survey--26-december-2026) were added. No electrical measurement or replacement verification has been performed. Thirteen public copies have inspection marks masked where needed; private originals are retained.
+
 ## Evidence and next steps
 
 See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.

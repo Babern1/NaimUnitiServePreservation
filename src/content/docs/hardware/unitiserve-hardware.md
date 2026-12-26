@@ -19,7 +19,7 @@ Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent
 | [Power and front panel](/NaimUnitiServePreservation/hardware/power-and-front-panel/) | External 12 V 4.17 A; PicoPSU-style DC/DC converter | Label / visual identification; actual module unknown |
 | [Front-panel PCB](/NaimUnitiServePreservation/hardware/front-panel-pcb/) | J1 eight-position harness; AT42QT1010 touch sensor candidate | Visible markings and datasheet match; electrical map unresolved |
 | [PCI audio](/NaimUnitiServePreservation/hardware/pci-audio-card/) | Naim HD PCI Card 01-001-0355_R1, VIA VT1724 | Visible markings, both sides photographed |
-| [Digital output](/NaimUnitiServePreservation/hardware/digital-output/) | UnitiServe Digital Output Board 01-001-0378_R2, 06-001-0249_R2 | Visible markings |
+| [Digital output](/NaimUnitiServePreservation/hardware/digital-output/) | UnitiServe Digital Output Board 01-001-0378_R2, 06-001-0249_R2 | Both sides photographed; provisional component-value inventory |
 | [System Services](/NaimUnitiServePreservation/hardware/system-services/) | Naim 01-001-0270_R6, ST ARM controller | Board and chip markings |
 | BIOS | Naim-labelled socketed device | Exact underlying flash part and contents unknown |
 

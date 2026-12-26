@@ -146,6 +146,24 @@ All seven reverse-side originals remain private; public copies are cropped, meta
 - 2026-12-26: [Complete rear digital output board underside](/NaimUnitiServePreservation/images/2026-12-26/digital-board-full-underside.webp)
 - 2026-12-26: [Digital output pulse transformer and adjacent components](/NaimUnitiServePreservation/images/2026-12-26/digital-transformer.webp)
 
+### Digital Output Board R2 component-value close-ups
+
+- 2026-12-26: [J101, U101 and C102](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-j101-u101.webp)
+- 2026-12-26: [T400 and adjacent components; inspection marks masked](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-transformer-front.webp)
+- 2026-12-26: [J102 and right-hand resistor bank](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-j102-resistor-bank.webp)
+- 2026-12-26: [Optical output and C104](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-optical-resistors.webp)
+- 2026-12-26: [BNC side and C103/C113](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-bnc-side.webp)
+- 2026-12-26: [R103/R120 and optical module](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-r120-optical.webp)
+- 2026-12-26: [J101 position marking and J105 bracket](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-j101-bracket.webp)
+- 2026-12-26: [T400 and R107 detail](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-t400-r107.webp)
+- 2026-12-26: [U101 and C102 markings](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-u101-marking.webp)
+- 2026-12-26: [Reverse side at J102](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-reverse-j102.webp)
+- 2026-12-26: [Reverse side at J101](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-reverse-j101.webp)
+- 2026-12-26: [Reverse BNC mounting and copper routing](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-reverse-bnc.webp)
+- 2026-12-26: [Reverse optical mounting and copper routing](/NaimUnitiServePreservation/images/2026-12-26/digital-r2-reverse-optical.webp)
+
+See the [component inventory](/NaimUnitiServePreservation/hardware/digital-output/#component-value-survey--26-december-2026). All thirteen private originals are retained; selected inspection marks are masked in the public copies, and background cropped as appropriate.
+
 ## Motherboard after daughterboard removal
 
 ![Original motherboard audio circuitry](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
