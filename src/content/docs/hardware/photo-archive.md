@@ -219,4 +219,27 @@ Fifteen selected public photographs from the twenty-photo extraction batch are i
 - 2026-12-26: [VT1724 controller close-up](/NaimUnitiServePreservation/images/2026-12-26/pci-vt1724.webp)
 - 2026-12-26: [Crystal and surrounding circuitry](/NaimUnitiServePreservation/images/2026-12-26/pci-clocks.webp)
 
+### HD PCI Card R1 component-value close-ups
+
+- 2026-12-26: [J400 ribbon connector](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-j400.webp)
+- 2026-12-26: [U507 and capacitors](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-u507-caps.webp)
+- 2026-12-26: [U507 marking and banded resistors](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-u507-marking.webp)
+- 2026-12-26: [U301 socket, adjacent resistors and C243 (label masked)](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-u301-socket.webp)
+- 2026-12-26: [U302, C312/C313 and resistor bank](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-u302-caps.webp)
+- 2026-12-26: [Controller left, resistors and ceramic capacitors](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-controller-left.webp)
+- 2026-12-26: [MELF resistor bands](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-resistor-bands.webp)
+- 2026-12-26: [VT1724 left-side marking](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-controller-left-marking.webp)
+- 2026-12-26: [VT1724 right-side marking](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-controller-right-marking.webp)
+- 2026-12-26: [U500/U501 clock inverter markings](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-clock-logic.webp)
+- 2026-12-26: [Crystal markings and neighbouring components](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-crystals.webp)
+- 2026-12-26: [U506 and clock supply region](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-u506-power.webp)
+- 2026-12-26: [L500 code](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-l500-marking.webp)
+- 2026-12-26: [Right edge, U506 and C100-DNF](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-right-edge.webp)
+- 2026-12-26: [Reverse mounting bracket and edge contacts](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-reverse-bracket.webp)
+- 2026-12-26: [Reverse copper planes](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-reverse-planes.webp)
+- 2026-12-26: [Reverse U301 socket area](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-reverse-socket.webp)
+- 2026-12-26: [Reverse J400 connector area](/NaimUnitiServePreservation/images/2026-12-26/pci-r1-reverse-j400.webp)
+
+See the [component value survey](/NaimUnitiServePreservation/hardware/pci-audio-card/#component-value-survey--26-december-2026). The eighteen new public views are cropped and selected inspection markings masked; the private originals are retained.
+
 Photos supplied by the project owner for this public preservation record. All third-party rights remain with their respective owners.
