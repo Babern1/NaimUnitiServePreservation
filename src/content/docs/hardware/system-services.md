@@ -10,10 +10,10 @@ The separate Naim System Services PCB was documented in the 24–26 December ses
 | STR912FAW44X6 | ST ARM9-family embedded flash microcontroller; exact application and firmware untested |
 | U500 | MAX3250CAI, isolated serial-transceiver type; candidate for internal motherboard COM2 path, routing to device not yet traced |
 | U400 / U401 | MM74HC14M Schmitt-trigger inverter devices |
-| U605 | Marking consistent with a serial EEPROM in the 24LC64 family; not confirmed |
-| U602 | LM1117-family adjustable regulator candidate; output voltage and exact device not measured |
-| U603 | Unresolved device |
-| U604 / U601 | Unpopulated positions marked DNF |
+| U605 | NC7S32 single two-input OR gate; high-confidence marking and package match (corrects initial EEPROM hypothesis) |
+| U602 | N03A marking matches National/TI LM1117MP-ADJ adjustable regulator; output voltage unmeasured |
+| U603 | Faint N03A-like marking; LM1117MP-ADJ candidate, not yet confirmed |
+| U600 | Unpopulated footprint in latest component-side photos; other DNF positions require reference cross-check |
 | J402 | 14-position FFC routed to digital output board J102 |
 | J301 | Two-position connector; function unresolved |
 | J302 / J303 | Two-position connectors; earlier tracing associates these with motherboard F_PANEL1 power-button and reset pairs; which connector serves which pair remains unconfirmed |
@@ -33,3 +33,9 @@ The owner identified the original grey ribbon harness between the PC motherboard
 This physical connection is consistent with the existing U500 isolated serial-transceiver identification and strengthens the hypothesis that the PC communicates with the embedded System Services controller via an internal serial interface. The specific System Services header designation, cable continuity, connection to U500, serial settings and messages remain to be established. The rear-panel COM1 is a separate motherboard interface and should not be conflated with this internal path. This does not establish that any particular software component uses COM2 or which protocol it carries.
 
 Reference: [ST STR912FAW44](https://www.st.com/en/microcontrollers-microprocessors/str912faw44.html).
+
+## Component inventory — 26 December 2026
+
+Sixteen further close-ups enable identification of nine 10 µF, 35 V Panasonic FK electrolytic capacitors, numerous marked resistors, the 25 MHz crystal, and U605 and U602 as described above. The [provisional component inventory](/NaimUnitiServePreservation/hardware/system-services-components/) includes values, marking interpretations, source photographs, unresolved references and a downloadable CSV. Actual voltages, component tolerances, pad dimensions and the electrical circuit remain unverified.
+
+![System Services component side following detailed inspection](/NaimUnitiServePreservation/images/2026-12-26/services-r6-overview.webp)

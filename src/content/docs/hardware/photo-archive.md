@@ -32,6 +32,29 @@ Click an image link to inspect the larger view.
 - 2026-12-26: [System-services board connector area](/NaimUnitiServePreservation/images/2026-12-26/service-board-front-connector.webp)
 - 2026-12-26: [Harness fitted to system-services board](/NaimUnitiServePreservation/images/2026-12-26/service-board-harness.webp)
 
+### System Services R6 component-value close-ups — 26 December
+
+![R6 component side with individual inspection markings masked](/NaimUnitiServePreservation/images/2026-12-26/services-r6-overview.webp)
+
+- [Full component-side PCB, inspection markings masked](/NaimUnitiServePreservation/images/2026-12-26/services-r6-overview.webp)
+- [Capacitors and mixed resistor codes](/NaimUnitiServePreservation/images/2026-12-26/services-r6-capacitors-resistors.webp)
+- [U603 and J406 area](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u603-j406.webp)
+- [U603 resistor / capacitor details](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u603-resistor-detail.webp)
+- [Serial transceiver resistor group](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u500-resistors.webp)
+- [Serial interface capacitor group](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u500-capacitors.webp)
+- [U500 and C608](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u500-c608.webp)
+- [Crystal X601 and J400 resistor group](/NaimUnitiServePreservation/images/2026-12-26/services-r6-x601-j400.webp)
+- [X601 and adjacent resistors](/NaimUnitiServePreservation/images/2026-12-26/services-r6-x601-resistors.webp)
+- [U605 device and lower resistor row](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u605.webp)
+- [U602 and J301–J303](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u602-connector-area.webp)
+- [U602 device marking](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u602-marking.webp)
+- [U401, R406 and D403](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u401-r406.webp)
+- [ST ARM microcontroller](/NaimUnitiServePreservation/images/2026-12-26/services-r6-mcu.webp)
+- [C600 and unpopulated sites; stickers masked](/NaimUnitiServePreservation/images/2026-12-26/services-r6-c600-dnf.webp)
+- [Schmitt-trigger inverters and S600](/NaimUnitiServePreservation/images/2026-12-26/services-r6-u400-u401-switch.webp)
+
+See the [provisional component inventory](/NaimUnitiServePreservation/hardware/system-services-components/) for decoded markings, unresolved references and the CSV. The sixteen originals remain private; public copies are cropped or permanently masked where necessary.
+
 ## Flat flexible cables
 
 ![Ribbon fitted to digital output board](/NaimUnitiServePreservation/images/2026-12-24/ribbon-installed.webp)
