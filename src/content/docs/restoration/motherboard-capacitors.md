@@ -8,7 +8,7 @@ At least two electrolytic capacitors close to the internal DC/DC power converter
 
 Some readable parts have been identified as **Nippon Chemi-Con KZG 1500 µF, 6.3 V** and a **Rubycon YXG 100 µF, 16 V**. Reference photographs of stock VIA EPIA EN motherboards suggest additional values, but these references **cannot verify the actual components in an individual UnitiServe**.
 
-**A complete, verified recap bill of materials does not yet exist.**
+**A complete, verified recap bill of materials does not yet exist.** A stock EN-series comparison suggests 18 radial electrolytic positions, including a three-capacitor regulator bank for which a sister-board image indicates 1500 µF / 10 V. That is a strong candidate for the failed pair and adjacent capacitor, not a confirmed original rating. Other reference positions suggest nine 1500 µF / 6.3 V candidates, three 1500 µF / 10 V candidates, one 100 µF / 16 V position, and five unresolved positions. These counts are provisional and must not be used as an ordering list. Actual dimensions, pitch and markings are required. The newly exposed audio/PCI corner also confirms the need to inventory that area.
 
 ## Recording the original board
 

@@ -1,0 +1,31 @@
+---
+title: 24–26 December 2026 — Storage, electronics and disassembly
+---
+Following the [20 December initial inspection](/NaimUnitiServePreservation/research-log/2026-12-20-initial-findings/), the owner documented successive stages of disassembly. The purpose remains to preserve and maintain the original HDD-based UnitiServe.
+
+## 24 December — Hard drive and original operating environment
+
+- Documented the 2 TB Seagate Pipeline HD drive, Naim drive part number, PCB revision and vibration-isolating sled.
+- Documented the daughterboard layout and original ribbon routing.
+- Privately checked the integrity of the original XPE and SYSTEM file-level exports. Both reassembled archive sets passed CRC checks; a multi-volume database-file issue was corrected on the working copy.
+- The preserved file-level exports establish the recorded original Windows XP Embedded environment and release 1.7b. They are not a full sector image or a boot/recovery test.
+
+## 25 December — System services and power
+
+- Photographed the Naim System Services board, the integrated controller and connector areas.
+- Documented the small ATX DC/DC power assembly and internal wiring without asserting a converter model or electrical pinout.
+
+## 26 December — Digital outputs and motherboard
+
+- Documented the front panel and both sides of the flat flexible cables, including exposed contact orientation.
+- Removed and photographed both sides of the rear digital output PCB, including its BNC and optical interfaces, transformer, driver IC and board revision.
+- With the digital output board removed, revealed the native VIA audio codec and normally concealed motherboard audio connections.
+- Recorded the Naim NSb01-09 firmware label and the socket around the chip.
+- Removed the Naim HD PCI audio card after cutting its retaining cable tie and undoing the rear mounting bracket. Both sides, the VT1724 controller, J400 connector, clock components and socketed device were photographed.
+- Recorded the motherboard F_PANEL1 harness and SATA1 connection.
+
+## Evidence and next steps
+
+See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.
+
+The photographs establish physical construction and visible markings, not successful powered operation. Pinouts, supply voltages, actual clock frequencies, the firmware device identity, a complete capacitor BOM and a verified full-disk image remain open preservation tasks. No proprietary binaries, images, licence information or private user data are included in the public archive.

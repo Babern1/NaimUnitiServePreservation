@@ -1,0 +1,94 @@
+---
+title: Owner photograph archive
+---
+
+These selected photographs document the original unit during the 24–26 December 2026 inspection. Individual identifiers and barcodes are permanently masked where visible; image metadata was removed from public copies. The original files are preserved separately. The photographs are evidence of observed construction, not a validated service manual.
+
+Click an image link to inspect the larger view.
+
+## Hard disk and mounting
+
+![Installed hard drive and support structure (licence label masked)](/NaimUnitiServePreservation/images/2026-12-24/drive-installed.webp)
+
+- 2026-12-24: [Installed hard drive and support structure (licence label masked)](/NaimUnitiServePreservation/images/2026-12-24/drive-installed.webp)
+- 2026-12-24: [Naim 2 TB drive label (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-24/drive-label.webp)
+- 2026-12-24: [Drive mounting sled, foam and rubber mounts](/NaimUnitiServePreservation/images/2026-12-24/drive-sled.webp)
+
+## System services board
+
+![Installed system-services board](/NaimUnitiServePreservation/images/2026-12-24/service-board-installed.webp)
+
+- 2026-12-24: [Installed system-services board](/NaimUnitiServePreservation/images/2026-12-24/service-board-installed.webp)
+- 2026-12-24: [System-services board upper connector area](/NaimUnitiServePreservation/images/2026-12-24/service-board-upper.webp)
+- 2026-12-24: [System-services board component detail](/NaimUnitiServePreservation/images/2026-12-24/service-board-detail-1.webp)
+- 2026-12-24: [System-services board component detail](/NaimUnitiServePreservation/images/2026-12-24/service-board-detail-2.webp)
+- 2026-12-24: [System-services board connector and component detail](/NaimUnitiServePreservation/images/2026-12-24/service-board-detail-3.webp)
+- 2026-12-25: [System-services board component detail](/NaimUnitiServePreservation/images/2026-12-25/service-component.webp)
+- 2026-12-25: [System-services board](/NaimUnitiServePreservation/images/2026-12-25/service-board.webp)
+- 2026-12-25: [System-services board connector view](/NaimUnitiServePreservation/images/2026-12-25/service-board-connectors.webp)
+- 2026-12-26: [System-services board connector area](/NaimUnitiServePreservation/images/2026-12-26/service-board-front-connector.webp)
+- 2026-12-26: [Harness fitted to system-services board](/NaimUnitiServePreservation/images/2026-12-26/service-board-harness.webp)
+
+## Flat flexible cables
+
+![Ribbon fitted to digital output board](/NaimUnitiServePreservation/images/2026-12-24/ribbon-installed.webp)
+
+- 2026-12-24: [Ribbon fitted to digital output board](/NaimUnitiServePreservation/images/2026-12-24/ribbon-installed.webp)
+- 2026-12-26: [Narrow ribbon cable printed identification](/NaimUnitiServePreservation/images/2026-12-26/narrow-ribbon-marking.webp)
+- 2026-12-26: [Narrow ribbon cable contact face](/NaimUnitiServePreservation/images/2026-12-26/narrow-ribbon-fold.webp)
+- 2026-12-26: [Wide ribbon cable contact face](/NaimUnitiServePreservation/images/2026-12-26/wide-ribbon-contact-face.webp)
+- 2026-12-26: [Wide FFC with manufacturer and type marking](/NaimUnitiServePreservation/images/2026-12-26/wide-ribbon-marking.webp)
+
+## Power and wiring
+
+![Power assembly and wiring](/NaimUnitiServePreservation/images/2026-12-25/power-assembly.webp)
+
+- 2026-12-25: [Power assembly and wiring](/NaimUnitiServePreservation/images/2026-12-25/power-assembly.webp)
+- 2026-12-25: [Power assembly detail](/NaimUnitiServePreservation/images/2026-12-25/power-detail.webp)
+- 2026-12-25: [Power wiring and connector detail](/NaimUnitiServePreservation/images/2026-12-25/power-wiring.webp)
+- 2026-12-25: [Rear DC input wiring detail](/NaimUnitiServePreservation/images/2026-12-25/power-harness-close.webp)
+- 2026-12-25: [Power harness and connectors](/NaimUnitiServePreservation/images/2026-12-25/power-harness.webp)
+- 2026-12-25: [Internal wiring route](/NaimUnitiServePreservation/images/2026-12-25/sata-power-routing.webp)
+
+## Front panel and header
+
+![Front-panel assembly](/NaimUnitiServePreservation/images/2026-12-26/front-panel.webp)
+
+- 2026-12-26: [Front-panel assembly](/NaimUnitiServePreservation/images/2026-12-26/front-panel.webp)
+- 2026-12-26: [Front-panel detail](/NaimUnitiServePreservation/images/2026-12-26/front-panel-detail.webp)
+- 2026-12-26: [Motherboard front-panel header and SATA1](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header.webp)
+- 2026-12-26: [Motherboard harness fitted](/NaimUnitiServePreservation/images/2026-12-26/motherboard-header-connected.webp)
+
+## Digital output PCB
+
+![Digital output board optical side](/NaimUnitiServePreservation/images/2026-12-26/digital-optical-overview.webp)
+
+- 2026-12-26: [Digital output board optical side](/NaimUnitiServePreservation/images/2026-12-26/digital-optical-overview.webp)
+- 2026-12-26: [Digital output board BNC side](/NaimUnitiServePreservation/images/2026-12-26/digital-bnc-overview.webp)
+- 2026-12-26: [Digital output board driver IC and identification](/NaimUnitiServePreservation/images/2026-12-26/digital-driver-board.webp)
+- 2026-12-26: [Digital output board optical connector detail](/NaimUnitiServePreservation/images/2026-12-26/digital-optical-connector.webp)
+- 2026-12-26: [Digital output board underside](/NaimUnitiServePreservation/images/2026-12-26/digital-board-underside.webp)
+- 2026-12-26: [Complete rear digital output board underside](/NaimUnitiServePreservation/images/2026-12-26/digital-board-full-underside.webp)
+- 2026-12-26: [Digital output pulse transformer and adjacent components](/NaimUnitiServePreservation/images/2026-12-26/digital-transformer.webp)
+
+## Motherboard after board removal
+
+![Original motherboard audio circuitry](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
+
+- 2026-12-26: [Original motherboard audio circuitry](/NaimUnitiServePreservation/images/2026-12-26/native-audio.webp)
+- 2026-12-26: [Motherboard I/O area (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/motherboard-io.webp)
+- 2026-12-26: [Ethernet jack (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-26/ethernet-jack.webp)
+- 2026-12-26: [Socketed Naim-labelled firmware chip](/NaimUnitiServePreservation/images/2026-12-26/bios-label.webp)
+
+## Naim HD PCI Card
+
+![PCI card reverse and mounting bracket](/NaimUnitiServePreservation/images/2026-12-26/pci-back-bracket.webp)
+
+- 2026-12-26: [PCI card reverse and mounting bracket](/NaimUnitiServePreservation/images/2026-12-26/pci-back-bracket.webp)
+- 2026-12-26: [PCI card reverse and ribbon connector](/NaimUnitiServePreservation/images/2026-12-26/pci-back-ribbon.webp)
+- 2026-12-26: [VIA Envy24HT controller and clock circuits](/NaimUnitiServePreservation/images/2026-12-26/pci-controller.webp)
+- 2026-12-26: [Naim HD PCI Card identification and J400](/NaimUnitiServePreservation/images/2026-12-26/pci-identification.webp)
+- 2026-12-26: [VT1724 controller close-up](/NaimUnitiServePreservation/images/2026-12-26/pci-vt1724.webp)
+- 2026-12-26: [Crystal and surrounding circuitry](/NaimUnitiServePreservation/images/2026-12-26/pci-clocks.webp)
+
+Photos supplied by the project owner for this public preservation record. All third-party rights remain with their respective owners.

@@ -4,7 +4,7 @@ title: Preserving the original hard disk
 
 The original hard disk carries the UnitiServe's operating environment, and its contents are an important part of preserving the existing machine.
 
-The exact disk model, condition and partitioning in the inspected unit have not yet been documented. A **non-destructive, verifiable sector backup** is an appropriate preservation objective before attempting invasive maintenance.
+The 24 December inspection identified a Seagate ST2000VM003-1CT164 2 TB SATA disk (Naim 06-003-0099). Its mounting is documented in the [storage page](/NaimUnitiServePreservation/hardware/storage-and-optical/). The owner’s XPE and SYSTEM file-level exports were checked privately; the reassembled archive sets passed CRC checks after a multi-volume file issue was corrected on a working copy. They are not a complete sector-level image and cannot establish recoverability of the original boot sectors, partitioning or full filesystem metadata. Disk health and successful recovery remain unverified. A **non-destructive, verifiable sector backup** is an appropriate preservation objective before attempting invasive maintenance.
 
 ## Priorities
 

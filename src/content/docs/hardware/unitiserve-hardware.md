@@ -4,33 +4,32 @@ sidebar:
   order: 1
 ---
 
-The initial inspection used **owner-supplied, non-disassembly photographs**, reviewed on 20 December 2026. These observations concern the original **HDD-based UnitiServe**. Other production revisions may differ.
-
-## Hardware at a glance
+Initial owner-supplied photographs were reviewed on 20 December 2026. Subsequent inspection and disassembly on 24–26 December expanded the inventory. These observations concern one HDD-based UnitiServe; other production revisions may differ.
 
 | Component | Identification | Evidence / qualification |
 | --- | --- | --- |
-| Motherboard | [VIA EPIA-EN15000G Mini-ITX](https://theretroweb.com/motherboards/s/via-epia-en) | Board markings in photographs |
+| [Motherboard](/NaimUnitiServePreservation/hardware/motherboard/) | VIA EPIA-EN15000G Mini-ITX | Board marking |
 | Processor | VIA C7 at nominal 1.5 GHz | Published motherboard specification |
-| Memory | DDR2 module, approximately 1 GB | Initial photographed configuration |
-| Operating system | Windows XP Embedded | Reported/documented platform; disk not yet inspected |
-| Hard disk | Internal SATA disk | Visible; exact model not yet legible |
-| CD/DVD drive | TEAC DV-W28SS series | Identified from label |
-| Power supply | External 12 V 4.17 A supply | Stated on supply |
-| DC/DC converter | PicoPSU-style plug-in ATX module | Visual resemblance; actual brand/model unknown |
-| Digital audio | Naim PCI board using VIA VT1724-family controller | Component identification |
-| System Services | Naim services board with ST ARM controller | Board and chip markings |
-| BIOS chip | Naim-stickered legacy flash at standard motherboard location | Exact device and contents unknown |
+| Memory | Transcend 1 GB 2Rx8 DDR2-667 | Module label |
+| Operating system | Windows XP Embedded SP2; recorded release 1.7b | Private file-level evidence; no boot test |
+| [Hard disk](/NaimUnitiServePreservation/hardware/storage-and-optical/) | Seagate ST2000VM003-1CT164, 2 TB SATA; Naim 06-003-0099 | Drive label and disassembly |
+| CD/DVD drive | TEAC DV-W28SS-W93, A01 | Label |
+| [Power and front panel](/NaimUnitiServePreservation/hardware/power-and-front-panel/) | External 12 V 4.17 A; PicoPSU-style DC/DC converter | Label / visual identification; actual module unknown |
+| [PCI audio](/NaimUnitiServePreservation/hardware/pci-audio-card/) | Naim HD PCI Card 01-001-0355_R1, VIA VT1724 | Visible markings, both sides photographed |
+| [Digital output](/NaimUnitiServePreservation/hardware/digital-output/) | UnitiServe Digital Output Board 01-001-0378_R2, 06-001-0249_R2 | Visible markings |
+| [System Services](/NaimUnitiServePreservation/hardware/system-services/) | Naim 01-001-0270_R6, ST ARM controller | Board and chip markings |
+| BIOS | Naim NSb01-09 label on socketed device | Exact underlying flash part and contents unknown |
 
-## Standard hardware and Naim-specific hardware
+## Physical architecture
 
-The VIA board, memory, drive mechanism and storage are recognisable PC-era components. However, the digital-audio card and system-services PCB are Naim-specific, and a visually similar replacement must **not** be assumed compatible without further electrical and mechanical evidence.
+The motherboard hosts the PCI audio card. Its wide FFC routes to the rear digital output board. A second, narrower FFC links the rear board to System Services. The rear board also carries the BNC and optical outputs and a front-panel harness connection. These links are observed physical connections; the electrical signal map has not been verified.
 
-The full component inventory, connector mapping, power distribution and production-revision differences remain to be documented.
+The VIA motherboard, memory, storage and optical mechanism are recognisable PC-era parts. Naim-specific boards must not be assumed interchangeable with visually similar hardware.
 
-## Reference sources
+[Browse the dated photograph catalogue](/NaimUnitiServePreservation/hardware/photo-archive/).
 
-- [VIA EPIA EN operating-guide search](https://www.google.com/search?q=VIA+EPIA+EN+operating+guide)
+## References
+
+- [VIA EPIA-EN15000G motherboard on The Retro Web](https://theretroweb.com/motherboards/s/via-epia-en)
+- [VIA EPIA EN operating guide](https://resources.mini-box.com/online/MBD-V-EN15000G/MBD-V-EN15000G-manual.pdf)
 - [Naim HDX engineering whitepaper](https://media.focal-naim.com/naim/file_manager_files/pages/legal/white-papers/hdx/naim-hdx-hard-disk-player.pdf), a related model; not a UnitiServe schematic.
-
-No third-party images or manuals are reproduced on this website.
