@@ -28,6 +28,10 @@ Following the [20 December initial inspection](/NaimUnitiServePreservation/resea
 
 The owner reported removing the motherboard screws. Six new photographs record exposed mounting positions MH1, MH2, MH3 (beside the ATX power connector) and the native audio corner, the rear panel fastener, and the aluminium heatsink angle bracket with two vacant face screw positions and two fitted base nuts. The motherboard is still shown in the chassis; extraction, fastener specifications and thermal interface construction remain to be documented.
 
+### Drive connector adhesive
+
+During drive disconnection, the original SATA data and power connectors were found to be strongly secured with very rubbery yellow/amber adhesive that resisted cutting. The owner photographed the removed material and the unplugged connector assemblies with residue. The adhesive appears to serve a mechanical retention role, but its chemical type and specification have not been established. See the [storage and optical drive page](/NaimUnitiServePreservation/hardware/storage-and-optical/).
+
 ## Evidence and next steps
 
 See the [hardware overview](/NaimUnitiServePreservation/hardware/unitiserve-hardware/) and [photo archive](/NaimUnitiServePreservation/hardware/photo-archive/) for the detailed component identifications and original-owner photographs. Individual identifiers are permanently masked in the public copies; private originals are kept separately.

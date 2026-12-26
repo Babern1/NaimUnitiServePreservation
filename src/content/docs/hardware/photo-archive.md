@@ -14,6 +14,9 @@ Click an image link to inspect the larger view.
 - 2026-12-24: [Naim 2 TB drive label (identifiers masked)](/NaimUnitiServePreservation/images/2026-12-24/drive-label.webp)
 - 2026-12-24: [Drive mounting sled, foam and rubber mounts](/NaimUnitiServePreservation/images/2026-12-24/drive-sled.webp)
 
+- 2026-12-26: [Removed flexible drive-connector adhesive](/NaimUnitiServePreservation/images/2026-12-26/drive-retention-adhesive.webp)
+- 2026-12-26: [Disconnected SATA and power connector assemblies with adhesive residue](/NaimUnitiServePreservation/images/2026-12-26/drive-sata-power-connectors.webp)
+
 ## System services board
 
 ![Installed system-services board](/NaimUnitiServePreservation/images/2026-12-24/service-board-installed.webp)
